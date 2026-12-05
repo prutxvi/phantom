@@ -11,6 +11,8 @@
 
 *Recon → Crawl → Fuzz → Exploit → Report → **Exploitation Playbook**. One command.*
 
+<img src="assets/banner.png" alt="Phantom — autonomous web vulnerability discovery & exploitation" width="100%"/>
+
 </div>
 
 ---
@@ -118,7 +120,11 @@ python3 phantom.py https://example.com \
 python3 phantom.py https://example.com --skip-dirb --skip-ssrf --skip-post
 ```
 
+<img src="assets/terminal.png" alt="Phantom terminal output — live scan against a vulnerable target" width="100%"/>
+
 ## ⚙️ The Pipeline
+
+<img src="assets/pipeline.png" alt="Phantom pipeline — recon, crawl, dirb, params, fuzz, report, playbook" width="100%"/>
 
 ### 1. Recon
 - **Tech fingerprinting** — 20+ signatures (WordPress, Laravel, Django, Express, Next.js, Spring, Rails, Flask, Cloudflare, nginx, IIS, ...)
@@ -160,6 +166,8 @@ python3 phantom.py https://example.com --skip-dirb --skip-ssrf --skip-post
 | `CORSAuditor` | CORS misconfig | Arbitrary origin reflection with credentials | MEDIUM / HIGH |
 | `JSParser` | JS secrets | API keys, AWS, Stripe, GitHub, Google, Slack, private keys | CRITICAL / INFO |
 
+<img src="assets/modules.png" alt="Phantom vulnerability modules" width="100%"/>
+
 ## 🎯 Exploitation Playbook
 
 Every finding ships with ready-to-run next-step commands:
@@ -193,6 +201,8 @@ curl '/fetch?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F' \
 The playbook covers SQLmap invocations, reverse-shell one-liners, Redis gopher SSRF escalation, OAuth/SSO redirect chaining, and CORS exploitation JavaScript.
 
 ## 📄 Sample Report
+
+<img src="assets/report.png" alt="Phantom report output — findings + exploitation playbook" width="100%"/>
 
 ```markdown
 # ⚡ Phantom Report — http://target
@@ -236,6 +246,8 @@ unrecognized token: "'"
 | `--skip-js` | off | Skip JS secret extraction |
 
 ## 🏗 Architecture
+
+<img src="assets/architecture.png" alt="Phantom architecture — 23 classes, one file" width="100%"/>
 
 ```
 phantom.py
